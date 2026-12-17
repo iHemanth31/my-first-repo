@@ -1,1 +1,3 @@
-im learning git on main branch.
+I am learning Git on the main branch.
+I am learning Git on the feature branch.
+I am mastering merge conflicts.
